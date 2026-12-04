@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <tittle>Coffee and Tea with Order Button</tittle>
+        <style>
+            .container {
+                display: flex;
+                gap: 20px;
+                font-family: Arial, sans-serif;
+            }
+
+            .drink-card {
+                background-color:blanchedalmond;
+                border: 2px solid brown;
+                border-radius: 10px;
+                text-align:center;
+                width: 220px;
+
+            /*card Padding: keeps space between the border and all in*/
+            padding: 25px;
+            }
+
+            drink-card img {
+                 width: 100px;
+                 height: 160px; 
+                 object-fit: cover;
+                 border-radius: 6px;
+             }
+
+            drink-card h3{
+                margin: 15px 0;
+                color: black;
+
+            }
+            /*Button Styling with padding*/
+            .order-btn {
+                background-color:rgba(178, 34, 34, 0.356);
+                color:white;
+                border: none;
+                border-radius:5px;
+                font-size:16px;
+                cursor: pointer;
+
+                /*Button Padding: 10px top/bottom,24px left/right*/
+                padding:10px 24px;
+            }
+            
+            .order-btn:hover{
+                background-color: black;
+            }
+        
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <!--Coffee Cup Card-->
+            <div class="drink-card">
+                <img src="https://static.vecteezy.com/system/resources/previews/029/283/043/large_2x/coffee-coffee-cup-coffee-cup-coffee-cup-clipart-restaurant-coffee-cup-transparent-background-ai-generative-free-png.png">
+                <h3> Hot Coffee</h3>
+                <button class="order-btn">Order Now</button>
+            </div>
+
+            <!--Tea Cup Card-->
+            <div class="drink-card">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/051/674/486/small_2x/white-cup-and-plate-with-milk-tea-on-transparent-background-free-png.png">
+                <h3>Hot Milk Tea</h3>
+                <button class="order-btn">Order Now</button>
+            </div>
+    </body>
+</html>

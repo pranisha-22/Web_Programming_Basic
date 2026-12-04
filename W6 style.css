@@ -1,0 +1,27 @@
+ /* Heading color change */
+h1{ color: white;
+            background-color: green;}
+
+    /* Pragraph color change */
+       p { color: black;}
+            
+           
+   
+h2{ color: blue;}
+    p{ color : black;}
+    
+       
+
+h3{ color: black;}
+    p{ color: black;}
+      
+      body{ background-color: antiquewhite;}
+
+      .me{ color: red;}
+      .uni{ color: greenyellow;}
+      .hobby{ color: blueviolet;}
+      .lead{ color:rgb(226, 21, 89);}
+      
+      #topic{
+            background-color: rgb(107, 134, 107);
+             color: rgb(114, 185, 135);}
